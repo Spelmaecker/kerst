@@ -171,8 +171,8 @@ $('f').onsubmit=e=>{e.preventDefault();const v=norm($('fav').value);if(!v)return
  if(D.hp&&hit(v,['harrypotter','hogwarts','hogwartsbattle','harrypotterhogwartsbattle'])){
   say('Te voorspelbaar!',second?'Nee nee, Harry Potter telt echt niet mee. Kies een ander spel.':'Harry Potter? Dat wist ik natuurlijk al. Deze telt niet mee! Vul het volgende spel op je lijstje in.');
   second=true;$('q').textContent='En welk spel komt daarna?';$('fav').value='';$('fav').focus();return}
- if(hit(v,D.keys))say('Juist gegokt!',`${D.guess}, ik wist het! Ik ken jou duidelijk een beetje.`,1);
- else say('Daar zat ik naast!',D.hp&&!second?`Ik gokte op Harry Potter: Hogwarts Battle, en anders op ${D.guess}. Blijkbaar kan je me toch nog verrassen.`:`Ik gokte op ${D.guess}. Blijkbaar kan je me toch nog verrassen.`,1)};
+ if(hit(v,D.keys))say('Juist gegokt!',`${D.guess}, ik wist het! Ik ken jou duidelijk een beetje. En één ding weet ik zeker: niemand kan beter vogels spotten dan jij!`,1);
+ else say('Daar zat ik naast!',D.hp&&!second?`Ik gokte op Harry Potter: Hogwarts Battle, en anders op ${D.guess}. Blijkbaar kan je me toch nog verrassen. Maar één ding weet ik zeker: niemand kan beter vogels spotten dan jij!`:`Ik gokte op ${D.guess}. Blijkbaar kan je me toch nog verrassen. Maar één ding weet ik zeker: niemand kan beter vogels spotten dan jij!`,1)};
 $('again').onclick=()=>{second=false;$('q').textContent='Welk spel speelde jij het liefst in 2026?';$('fav').value='';$('res').hidden=$('again').hidden=true;$('f').hidden=false;$('fav').focus()};
 const hot=window.claude?.hot;
 function save(){hot?.snapshot?.(()=>({opened,v:$('fav').value}))}
