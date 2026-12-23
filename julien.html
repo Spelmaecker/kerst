@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kerstkaart voor Julien</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--c:#bf4d0f;--deep:#7d2f06;--rib:#1f5f9e;--me:#1f5f9e;--ink:#24191c;--soft:#5d5054}
+*{box-sizing:border-box;min-width:0}
+html{height:100%}
+body{margin:0;min-height:100%;background:var(--c);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,6vw,46px)}
+p{margin:0 0 1em}
+section{padding:clamp(44px,8vw,84px) max(5vw,20px);position:relative}
+.in{max-width:900px;margin:auto}
+.red{background:var(--c);color:#fff}.dark{background:var(--deep);color:#fff}.white{background:#fff}
+button{font:800 17px Nunito,sans-serif;min-height:48px;padding:10px 24px;border:0;border-radius:99px;cursor:pointer;background:var(--rib);color:#fff}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--ink)}
+[hidden]{display:none!important}
+#snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+#snow i{position:absolute;top:-4vh;border-radius:50%;background:#fff;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--x),110vh,0)}}
+body.open #snow i:nth-child(n+22){display:none}
+body.open #snow{z-index:1}
+body.open main>section>.in{position:relative;z-index:2}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#snow i{top:var(--y)}}
+</style></head><body>
+<div id="snow" aria-hidden="true"></div>
+
+<style>
+#gift{height:100svh;min-height:540px;display:grid;grid-template-rows:auto 1fr;text-align:center;color:#fff;overflow:hidden;position:relative;background:linear-gradient(var(--deep),var(--c) 70%)}
+#gift h1{font-size:clamp(52px,16vw,104px);padding:max(7vh,28px) 16px 0;position:relative;z-index:2}
+#land{position:absolute;inset:auto 0 0;width:100%;height:58%}
+#box{all:unset;cursor:pointer;position:relative;z-index:2;align-self:end;justify-self:center;width:min(74vw,44vh,360px);margin-bottom:max(11vh,34px);-webkit-tap-highlight-color:transparent}
+#box:focus-visible{outline:3px solid #fff;border-radius:20px}
+#box svg{display:block;width:100%;overflow:visible}
+#box b{display:inline-block;margin-top:14px;color:var(--ink);font:800 18px Nunito,sans-serif}
+#jump{animation:jump 1.15s cubic-bezier(.3,0,.6,1) infinite;transform-origin:160px 300px}
+@keyframes jump{0%,100%{transform:translateY(0) scale(1.05,.94)}18%{transform:translateY(-10px) scale(.98,1.03)}50%{transform:translateY(-58px) scale(1)}84%{transform:translateY(-8px) scale(.98,1.03)}}
+#sh{animation:sh 1.15s cubic-bezier(.3,0,.6,1) infinite;transform-origin:160px 306px}
+@keyframes sh{50%{transform:scale(.68);opacity:.5}}
+#lid{transition:transform .7s cubic-bezier(.2,.7,.3,1),opacity .6s .15s;transform-origin:280px 140px}
+#peek{transition:transform .7s .12s cubic-bezier(.2,.8,.3,1)}
+.go #jump,.go #sh{animation:none}
+.go #lid{transform:translate(70px,-150px) rotate(38deg);opacity:0}
+.go #peek{transform:translateY(-130px)}
+#gift.go{animation:out .45s .85s forwards}
+@keyframes out{to{opacity:0}}
+</style>
+<div id="gift">
+ <h1>Julien</h1>
+ <svg id="land" viewBox="0 0 800 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <path d="M0 150Q200 60 420 130T800 90V360H0Z" fill="#fff" opacity=".22"/>
+  <g fill="var(--deep)"><path transform="translate(196 0)" d="M96 70l46 74h-22l40 60H32l40-60H50Z"/><path transform="translate(-172 0)" d="M700 40l54 86h-26l46 70H626l46-70h-26Z"/><path d="M196 122l26 44h-12l22 34h-72l22-34h-12Z" opacity=".7"/><path d="M596 104l28 48h-13l24 36h-78l24-36h-13Z" opacity=".7"/></g>
+  <g fill="#fff"><path transform="translate(196 0)" d="M96 70l19 31q-10 8-19 0t-19 0Z"/><path transform="translate(-172 0)" d="M700 40l23 37q-12 9-23 0t-23 0Z"/></g>
+  <path d="M0 210Q240 130 460 196T800 170V360H0Z" fill="#fff"/><path d="M0 262Q300 196 800 268V360H0Z" fill="#e9eef2"/>
+ </svg>
+ <button id="box" aria-label="Open het cadeau voor Julien">
+  <svg viewBox="0 0 320 320" aria-hidden="true">
+   <ellipse id="sh" cx="160" cy="306" rx="122" ry="11" fill="#24191c" opacity=".22"/>
+   <g id="jump">
+    <g id="peek"><rect x="72" y="150" width="176" height="130" rx="6" fill="#fff"/><path d="M160 178l9 19 21 3-15 14 4 21-19-10-19 10 4-21-15-14 21-3Z" fill="var(--rib)"/></g>
+    <path d="M44 146h232v146a10 10 0 0 1-10 10H54a10 10 0 0 1-10-10Z" fill="#fbdcc4"/>
+    <path d="M206 146h70v146a10 10 0 0 1-10 10h-60Z" fill="#24191c" opacity=".09"/>
+    <g fill="#fff" opacity=".8"><circle cx="74" cy="186" r="5"/><circle cx="104" cy="226" r="5"/><circle cx="72" cy="262" r="5"/><circle cx="222" cy="184" r="5"/><circle cx="250" cy="222" r="5"/><circle cx="218" cy="264" r="5"/></g>
+    <path d="M138 146h44v156h-44Z" fill="var(--rib)"/>
+    <g id="lid">
+     <path d="M160 96C120 28 58 38 72 76c8 22 56 24 88 20Z" fill="var(--rib)"/><path d="M160 96c40-68 102-58 88-20-8 22-56 24-88 20Z" fill="var(--rib)"/>
+     <path d="M154 92C126 56 88 54 92 72c4 14 36 20 62 20ZM166 92c28-36 66-38 62-20-4 14-36 20-62 20Z" fill="#24191c" opacity=".22"/>
+     <rect x="30" y="98" width="260" height="52" rx="9" fill="#fbdcc4"/><rect x="30" y="138" width="260" height="12" rx="6" fill="#24191c" opacity=".12"/>
+     <rect x="138" y="98" width="44" height="52" fill="var(--rib)"/><rect x="143" y="78" width="34" height="28" rx="9" fill="var(--rib)"/><rect x="143" y="78" width="34" height="28" rx="9" fill="#fff" opacity=".18"/>
+    </g>
+    <g transform="rotate(-7 160 222)"><path d="M78 196h150a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8H78l-18-28Z" fill="#fff"/><circle cx="80" cy="224" r="5" fill="var(--deep)"/><text x="160" y="235" text-anchor="middle" font-family="Lilita One,Nunito,sans-serif" font-size="32" fill="var(--deep)">Julien</text></g>
+   </g>
+  </svg><b>Tik op je cadeau</b>
+ </button>
+</div>
+
+<main id="card" hidden>
+<style>
+#brief{background:linear-gradient(var(--deep),var(--c) 60%);min-height:100svh;display:grid;align-items:center}
+.paper{background:#fff;max-width:640px;margin:auto;padding:clamp(28px,6vw,56px);border-radius:6px;box-shadow:0 18px 0 -8px rgb(0 0 0/.18);animation:up .7s cubic-bezier(.2,.8,.3,1)}
+@keyframes up{from{transform:translateY(60px) scale(.94);opacity:0}}
+.paper h1{font-size:clamp(42px,11vw,60px);color:var(--c);margin-bottom:.4em;outline:0}
+.paper p:last-child{font:400 25px/1.2 "Lilita One",Nunito,sans-serif;color:var(--c);margin:1.2em 0 0}
+.down{text-align:center;margin:34px 0 0}
+</style>
+<section id="brief"><div class="in"><article class="paper"><h1 tabindex="-1" id="hi">Julien</h1><p>Ook al had ik dan 88 geschikte mooie kaartjes voor je.<br>Jij verdient een persoonlijk kaartje ;)</p><p>Wat hebben wij dit jaar veel gespeeld! We plakten samen stickers in Cozy Stickerville. We zochten de weg in het labyrint. En we waren echte spokenjagers in Fast Forward: FEAR.</p><p>Soms won ik. Maar pas op, jij wordt elk jaar beter! In Dragomino, Ubongo en Captain Flip heb jij mij verslagen.</p><p>Weet je wat ik het leukst vind? Dat we zo vaak samen winnen. Wij zijn een topteam!</p><p>Daarom een uitdaging voor 2027: win jij nog vaker van papa? Ik ben er klaar voor!</p><p>Dikke kus van papa</p><p>Vrolijk Kerst en een gelukkig 2027!</p></article>
+<p class="down"><button id="next">Bekijk onze cijfers</button></p></div></section>
+
+<style>
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 20px;margin-top:36px}
+.kpi .num{font-size:clamp(54px,11vw,84px);display:block}.kpi span{display:block;font-weight:800}.kpi small{font-size:15px;display:block}
+@media(max-width:640px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="red" id="cijfers"><div class="in"><h2>Ons speljaar 2026</h2><div class="kpi" id="kpi"></div></div></section>
+
+<style>
+.lead{color:var(--soft);margin:12px 0 0;max-width:60ch}
+.key{display:flex;gap:22px;flex-wrap:wrap;font-weight:800;margin:24px 0 6px}.key i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:-1px}
+.yr{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 14px;align-items:center;margin:20px 0}
+.yr strong{grid-row:span 2;font-size:18px}
+.bar{display:flex;align-items:center;gap:10px;font-weight:800}.bar i{height:22px;border-radius:0 5px 5px 0}
+.mon{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(3px,1vw,10px);align-items:end;height:220px;margin-top:26px}
+.mon div{display:grid;justify-items:center;align-content:end;height:100%;font-weight:800;font-size:15px}.mon i{width:100%;max-width:44px;border-radius:5px 5px 0 0;background:var(--c)}
+.mon span{font-weight:600;font-size:13px;color:var(--soft)}
+h2+.lead+.mon{margin-top:20px}.gap{margin-top:64px}
+</style>
+<section class="white"><div class="in"><h2>Jij tegen mij</h2><p class="lead">Potjes die de ene won en de andere niet. Wat we samen wonnen, telt hier niet mee.</p>
+<div class="key"><span><i style="background:var(--c)"></i>Jij won</span><span><i style="background:var(--me)"></i>Ik won</span></div><div id="duel"></div><p id="tot"></p>
+<h2 class="gap">Potjes per maand in 2026</h2><div class="mon" id="mon"></div></div></section>
+
+<style>
+#facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 44px;margin-top:34px}
+#facts .num{font-size:clamp(34px,7vw,46px);display:block;margin-bottom:6px}#facts p{margin:0}
+@media(max-width:640px){#facts{grid-template-columns:1fr}}
+</style>
+<section class="red"><div class="in"><h2>Leuke weetjes</h2><div id="facts"></div></div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:28px}
+.two h3{font-size:20px;margin:0 0 8px}.g{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;padding:8px 0}
+.g svg{width:52px;height:52px;border-radius:12px;background:var(--c)}.g b{font-weight:800;line-height:1.25}.g .num{font-size:28px;color:var(--c)}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+</style>
+<section class="white"><div class="in"><h2>Onze meest gespeelde spellen</h2><div class="two"><div><h3>In 2026</h3><div id="t1"></div></div><div><h3>Sinds 2024</h3><div id="t2"></div></div></div></div></section>
+
+<style>
+#quiz form{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+#quiz input{flex:1 1 240px;min-height:52px;border:0;border-radius:99px;padding:0 22px;font:600 17px Nunito,sans-serif;color:var(--ink);background:#fff}
+#quiz label{display:block;font-weight:800;font-size:19px;margin-top:20px}
+#res{background:#fff;color:var(--ink);border-radius:14px;padding:26px 28px}#res .num{font-size:32px;color:var(--c);display:block;margin-bottom:8px}#res p{margin:0}
+#again{margin-top:18px}
+#end{margin:52px 0 0;font-size:14px}
+</style>
+<section class="dark" id="quiz"><div class="in"><h2>Miniquiz: ken ik jou?</h2><p style="margin-top:14px;max-width:60ch">Ik heb gegokt welk spel jij dit jaar het liefst speelde. Vul je favoriet in en ontdek of ik juist zit.</p>
+<form id="f"><label for="fav" id="q" style="flex-basis:100%">Welk spel speelde jij het liefst in 2026?</label><input id="fav" list="games" autocomplete="off" placeholder="Naam van het spel" required><datalist id="games"></datalist><button>Controleer</button></form>
+<div id="res" role="status" hidden></div><button id="again" type="button" hidden>Opnieuw proberen</button>
+<p id="end">Cijfers uit mijn BoardGameGeek-logboek, tot en met 21 december 2026.</p></div></section>
+</main>
+
+<script>{
+const D={"kpi": [["potjes", 60, 232], ["uur gespeeld", 23, 72], ["speeldagen", 48, 164], ["verschillende spellen", 31, 104]], "duel": [[2024, 15, 25], [2025, 16, 29], [2026, 8, 12]], "tot": "Sinds 2024 won jij 39 keer van mij. En we wonnen 60 potjes samen, waarvan 23 dit jaar.", "mon": [6, 5, 9, 6, 4, 4, 15, 2, 5, 1, 0, 3], "facts": [["23 keer", "Zo vaak wonnen we dit jaar samen. Dat is meer dan in 2024 en meer dan in 2025!"], ["6 op een rij", "In maart en april won jij 6 potjes na elkaar. Vijf keer samen en één keer helemaal alleen."], ["11 - 6", "Dragomino, in maart 2026. Jij was de beste drakentemmer."], ["25 - 19", "Ubongo, in april 2026. Het was jouw eerste keer en je won meteen."], ["17 - 12", "Fast Forward: FEAR, in juli 2026. We speelden met vier en jij won van iedereen."], ["46 - 0", "Captain Flip, in maart 2025. Papa had nul punten. Nul!"]], "t1": [["Cozy Stickerville", 11, "huis"], ["Fast Forward: FEAR", 10, "spook"], ["Labyrinth: Chronicles", 3, "doolhof"], ["Little Alchemists", 3, "fles"]], "t2": [["Cozy Stickerville", 11, "huis"], ["Toriki: The Castaway Island", 11, "eiland"], ["Fast Forward: FEAR", 10, "spook"], ["Magic Keys", 9, "slot"], ["Zombie Kidz Evolution", 6, "hand"]], "hp": 0, "guess": "Cozy Stickerville", "keys": ["cozystickerville", "stickerville", "cozy", "cosystickerville"], "games": ["Badass Bunnies", "CLACK!", "Captain Flip", "Cas & Cato: Het grote zoek & vind familiespel", "Cascadia Junior", "Cat Earth", "Cozy Stickerville", "Dobble Connect", "Dragomino", "Dynamite", "EXIT: The Game – Kids: The Great Bee-scape", "Echidna Shuffle", "Fast Forward: FEAR", "Ghost Castle", "Graantje de Voorste: Het Bordspel", "ICECOOL", "LEGO: NINJAGO – Destiny's Bounty Adventures", "Labyrinth: Chronicles", "Little Alchemists", "MicroMacro: Kids – Crazy City Park", "Mountain Goats: Legacy", "Paleolino", "Purrramid", "Quacks & Co.: Quedlinburg Dash", "Rocking Raft", "Stomp the Plank", "That's Pretty Clever! Kids", "Ticket to Ride: First Journey (U.S.)", "Toy Battle", "Ubongo", "Zombie Teenz Evolution"]},$=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('snow').innerHTML=Array.from({length:54},()=>{const s=3+Math.random()*7,t=7+Math.random()*9;return `<i style="left:${Math.random()*100}%;width:${s}px;height:${s}px;opacity:${.45+Math.random()*.5};--x:${Math.random()*80-40}px;--y:${Math.random()*95}vh;animation-duration:${t}s;animation-delay:-${Math.random()*t}s"></i>`}).join('');
+$('kpi').innerHTML=D.kpi.map(k=>`<div><b class="num">${k[1]}</b><span>${k[0]}</span><small>${k[2]} sinds 2024</small></div>`).join('');
+const mx=Math.max(...D.duel.flatMap(q=>[q[1],q[2]]));
+$('duel').innerHTML=D.duel.map(([y,a,b])=>`<div class="yr"><strong>${y}</strong><div class="bar"><i style="width:${a/mx*88}%;background:var(--c)"></i>${a}</div><div class="bar"><i style="width:${b/mx*88}%;background:var(--me)"></i>${b}</div></div>`).join('');
+$('tot').textContent=D.tot;
+const mm=Math.max(...D.mon);
+$('mon').innerHTML=D.mon.map((n,i)=>`<div>${n}<i style="height:${n/mm*165}px"></i><span>${'jan feb mrt apr mei jun jul aug sep okt nov dec'.split(' ')[i]}</span></div>`).join('');
+$('facts').innerHTML=D.facts.map(f=>`<div><b class="num">${esc(f[0])}</b><p>${esc(f[1])}</p></div>`).join('');
+const W='fill="#fff"',L='fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"';
+const I={spook:`<path d="M13 41V25a13 13 0 0 1 26 0v16l-5-4-4 4-4-4-4 4-4-4Z" ${W}/><circle cx="21" cy="25" r="2.6" fill="var(--c)"/><circle cx="31" cy="25" r="2.6" fill="var(--c)"/>`,letter:`<path d="M14 40 26 12l12 28M18.500 30h15" ${L}/>`,doolhof:`<path d="M12 12h28v28H12V20h20v12H20v-4" ${L}/>`,fles:`<path d="M21 11h10M23 11v11L13 39h26L29 22V11" ${L}/><path d="M19 32h14l4 7H15Z" ${W}/>`,eiland:`<path d="M10 41q16-10 32 0Z" ${W}/><path d="M26 36q3-9 0-18M26 18q-8-6-13 2M26 18q8-6 13 2M26 18q-3-7-9-6M26 18q3-7 9-6" ${L}/>`,huis:`<path d="M12 28 26 14l14 14v12H12Z" ${W}/><path d="M22 40V30h8v10" fill="var(--c)"/>`,staf:`<path d="M13 40 31 20" ${L}/><path d="M36 8l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" ${W}/>`,ring:`<circle cx="26" cy="27" r="12" ${L}/><path d="M18 13l3-3M34 13l-3-3" ${L}/>`,raket:`<path d="M26 8c9 7 9 18 6 26H20c-3-8-3-19 6-26Z" ${W}/><circle cx="26" cy="21" r="4" fill="var(--c)"/><path d="M22 40v3M30 40v3" ${L}/>`,noot:`<path d="M20 37V15l17-4v21" ${L}/><circle cx="16" cy="37" r="5" ${W}/><circle cx="33" cy="32" r="5" ${W}/>`,hand:`<path d="M18 26V14M25 25V10M32 26V13M38 30v-9M18 26c-4-4-8 0-5 4l7 10h13c4-3 5-6 5-10" ${L}/>`,slot:`<rect x="13" y="24" width="26" height="18" rx="4" ${W}/><path d="M18 24v-5a8 8 0 0 1 16 0v5" ${L}/><circle cx="26" cy="33" r="3" fill="var(--c)"/>`,bom:`<circle cx="24" cy="31" r="12" ${W}/><path d="M32 22l5-6 5 2" ${L}/>`,bol:`<circle cx="26" cy="26" r="15" ${L}/><path d="M11 26h30M26 11c-9 9-9 21 0 30 9-9 9-21 0-30" fill="none" stroke="#fff" stroke-width="3"/>`,klok:`<circle cx="26" cy="26" r="15" ${L}/><path d="M26 17v9l6 5" ${L}/>`,loep:`<circle cx="23" cy="23" r="10" ${L}/><path d="M31 31l9 9" ${L}/>`};
+const row=([n,c,i])=>`<div class="g"><svg viewBox="0 0 52 52" aria-hidden="true">${I[i]}</svg><b>${esc(n)}</b><span class="num">${c}×</span></div>`;
+$('t1').innerHTML=D.t1.map(row).join('');$('t2').innerHTML=D.t2.map(row).join('');
+$('games').innerHTML=D.games.map(g=>`<option value="${esc(g)}">`).join('');
+
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let opened=false;
+const show=()=>{opened=true;$('gift').hidden=true;$('card').hidden=false;document.body.classList.add('open');save()};
+$('box').onclick=()=>{if($('gift').classList.contains('go'))return;$('gift').classList.add('go');setTimeout(()=>{show();scrollTo(0,0);$('hi').focus({preventScroll:true})},calm?0:1250)};
+$('next').onclick=()=>$('cijfers').scrollIntoView({behavior:calm?'auto':'smooth'});
+
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');
+const lev=(a,b)=>{let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(p[j]+1,q[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=q}return p[b.length]};
+const hit=(v,keys)=>keys.some(k=>v.includes(k)||lev(v,k)<=(k.length>9?3:k.length>6?2:0));
+let second=false;
+const say=(t,p,end)=>{$('res').hidden=false;$('res').innerHTML=`<b class="num"></b><p></p>`;$('res').firstChild.textContent=t;$('res').lastChild.textContent=p;$('f').hidden=!!end;$('again').hidden=!end};
+$('f').onsubmit=e=>{e.preventDefault();const v=norm($('fav').value);if(!v)return;
+ if(D.hp&&hit(v,['harrypotter','hogwarts','hogwartsbattle','harrypotterhogwartsbattle'])){
+  say('Te voorspelbaar!',second?'Nee nee, Harry Potter telt echt niet mee. Kies een ander spel.':'Harry Potter? Dat wist ik natuurlijk al. Deze telt niet mee! Vul het volgende spel op je lijstje in.');
+  second=true;$('q').textContent='En welk spel komt daarna?';$('fav').value='';$('fav').focus();return}
+ if(hit(v,D.keys))say('Juist gegokt!',`${D.guess}, ik wist het! Ik ken jou duidelijk een beetje.`,1);
+ else say('Daar zat ik naast!',D.hp&&!second?`Ik gokte op Harry Potter: Hogwarts Battle, en anders op ${D.guess}. Blijkbaar kan je me toch nog verrassen.`:`Ik gokte op ${D.guess}. Blijkbaar kan je me toch nog verrassen.`,1)};
+$('again').onclick=()=>{second=false;$('q').textContent='Welk spel speelde jij het liefst in 2026?';$('fav').value='';$('res').hidden=$('again').hidden=true;$('f').hidden=false;$('fav').focus()};
+const hot=window.claude?.hot;
+function save(){hot?.snapshot?.(()=>({opened,v:$('fav').value}))}
+$('fav').oninput=save;
+const start=d=>{if(d?.opened)show();if(d?.v)$('fav').value=d.v};
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}</script></body></html>
